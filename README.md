@@ -1,8 +1,8 @@
-# Asmitha ✨
+# Asmitha 
 
 <div align="center">
 
-### Data Science & AI Engineer
+### Data Science 
 
 **Python • Machine Learning • FastAPI • React • TypeScript**
 
@@ -311,19 +311,6 @@ Currently building a strong foundation across:
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Asmitha7inTech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Asmitha7inTech&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asmitha7inTech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
 
 ---
 
