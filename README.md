@@ -314,15 +314,6 @@ Currently building a strong foundation across:
 
 ---
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Asmitha7inTech&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
 
 # 💻 Coding & Developer Profiles
 
