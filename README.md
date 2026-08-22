@@ -18,8 +18,7 @@ Building intelligent applications that combine **data science, machine learning 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Asmitha7inTech&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" />
-<img src="https://img.shields.io/github/followers/Asmitha7inTech?label=FOLLOWERS&style=flat-square&color=blue" />
-<img src="https://img.shields.io/github/stars/Asmitha7inTech?label=STARS&style=flat-square&color=yellow" />
+
 
 </div>
 
