@@ -281,37 +281,7 @@ Building intelligent applications that combine **data science, machine learning 
 
 </div>
 
----
 
-# 🏆 Achievements & Experience
-
-* 🚀 Building and contributing to **AI-powered applications**
-* 🔬 Working with **open-source scientific AI projects**
-* 💻 Developing full-stack applications using **React + FastAPI**
-* 🧠 Applying machine learning to practical data science problems
-* 🎯 Actively strengthening software engineering and AI engineering skills
-* 🌱 Exploring opportunities in **open source, hackathons and technical communities**
-
----
-
-# 📚 Certifications & Learning
-
-Currently building a strong foundation across:
-
-* 🐍 Python Programming
-* 📊 Data Science
-* 🤖 Machine Learning
-* 🗄️ SQL & Databases
-* 🌐 Full-Stack Development
-* 🧠 Natural Language Processing
-* ⚙️ Software Engineering
-
-> Certifications will be added here as verified credentials are completed.
-
----
-
-
----
 
 
 # 💻 Coding & Developer Profiles
