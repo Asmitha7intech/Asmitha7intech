@@ -370,49 +370,11 @@ Test, document, deploy and continuously improve.
 
 ---
 
-# 🌱 Currently Learning
 
-```text
-Artificial Intelligence
-        ↓
-Machine Learning
-        ↓
-Deep Learning
-        ↓
-AI Engineering
-        ↓
-MLOps & Deployment
-        ↓
-Production-Ready Systems
-```
 
-### Current priorities
 
-* 🧠 Machine Learning fundamentals
-* 🐍 Advanced Python
-* ⚡ FastAPI & backend engineering
-* ⚛️ React + TypeScript
-* 🐳 Docker
-* 🔄 GitHub Actions & CI/CD
-* 🔐 Security & dependency management
-* ☁️ Deployment & cloud fundamentals
 
----
 
-# 🤝 Open Source & Collaboration
-
-I'm interested in contributing to projects involving:
-
-* Artificial Intelligence
-* Machine Learning
-* Data Science
-* Scientific Computing
-* Developer Tools
-* Open-source web applications
-
-If a project aligns with these areas, I'm always interested in learning, contributing and collaborating.
-
----
 
 # 📫 Connect With Me
 
