@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:1e3a5f,100:334155&height=190&section=header&text=Asmitha&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
 
-### Data Science student · Developer · Curious mind
+### Data Science student · Developer
 
 *I like learning how things work, building things that solve real problems, and making ideas come to life.*
 
@@ -15,8 +15,6 @@
 </div>
 
 ---
-
-## A little about me
 
 Hey, I'm **Asmitha**, an Integrated M.Sc. Data Science student at **Coimbatore Institute of Technology**.
 
