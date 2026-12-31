@@ -1,270 +1,158 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    ASMITHA | GITHUB PROFILE                    -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:1e3a5f,100:334155&height=190&section=header&text=Asmitha&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:172554,100:312E81&height=230&section=header&text=ASMITHA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
+### Data Science student · Developer · Curious mind
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+AI+%26+Machine+Learning;Engineering+Data-Driven+Solutions;Turning+Ideas+Into+Working+Systems" alt="Typing SVG"/>
-</a>
+*I like learning how things work, building things that solve real problems, and making ideas come to life.*
 
 <br/>
 
-<a href="https://github.com/Asmitha7inTech">
-<img src="https://img.shields.io/badge/GitHub-Asmitha7inTech-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/asmitha-t-744000245/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Asmitha7inTech&style=flat-square&color=6366F1&label=PROFILE+VIEWS"/>
+<a href="https://github.com/Asmitha7inTech">GitHub</a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/asmitha-t-744000245/">LinkedIn</a> &nbsp; · &nbsp;
+<a href="mailto:asmitha5021111@gmail.com">Email</a>
 
 </div>
 
 ---
 
-## `01 / WHOAMI`
+## A little about me
 
-```python
-class Asmitha:
-    def __init__(self):
-        self.role = "Data Science Student"
-        self.university = "Coimbatore Institute of Technology"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Data Science",
-            "AI Engineering",
-            "Full-Stack Development"
-        ]
+Hey, I'm **Asmitha**, an Integrated M.Sc. Data Science student at **Coimbatore Institute of Technology**.
 
-        self.currently_building = [
-            "Scientific AI applications",
-            "Quantitative financial systems",
-            "Student collaboration platforms",
-            "Data analytics dashboards"
-        ]
+I'm interested in the space where data, AI, and software engineering come together. I enjoy exploring new technologies, understanding the ideas behind them, and turning what I learn into projects that people can actually use.
 
-        self.mindset = "Learn → Build → Experiment → Ship"
+Most of my time goes into experimenting with AI and machine learning, developing full-stack applications, solving problems, and learning through building.
 
-    def say_hi(self):
-        return "Let's build something meaningful!"
+I'm always curious about what's happening under the hood — not just how to make something work, but why it works.
 
-me = Asmitha()
-print(me.say_hi())
-```
-
-- 🎓 Integrated M.Sc. Data Science student.
-- 🔬 Exploring scientific AI and open-source development.
-- 🧠 Interested in LLMs, RAG, machine learning and intelligent systems.
-- ⚙️ Building APIs and backend services with Python and FastAPI.
-- 🌐 Developing full-stack applications with React and TypeScript.
-- 🏆 Hackathon winner and technology enthusiast.
-
----
-
-## `02 / TECH STACK`
+## What I work with
 
 <div align="center">
 
-### LANGUAGES
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,sql" />
 
-### AI / MACHINE LEARNING / DATA SCIENCE
+**AI & Data**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
-<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+**Web & Backend**
 
-### BACKEND / DATABASES
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,prisma&theme=dark"/>
+**Databases & Tools**
 
-### FRONTEND
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,vite,tailwind&theme=dark"/>
-
-### TOOLS / ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,docker,git,github,linux" />
 
 </div>
 
----
+## Things I'm building
 
-## `03 / SELECTED PROJECTS`
+A few projects I'm spending time on:
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔬 VCell-AI</h3>
+### 🔬 VCell AI
 
-**AI-Powered Scientific Research Assistant**
+**Scientific Research Assistant**
 
-An AI-driven application for scientific research and exploration within the VCell ecosystem.
+Exploring how AI and retrieval systems can make scientific information easier to access and work with.
 
-- Retrieval-Augmented Generation
-- Semantic search and vector retrieval
-- Scientific information exploration
-- AI-powered research workflows
+`Python` `FastAPI` `RAG` `Qdrant`
 
-`Python` `FastAPI` `Next.js` `LangChain` `Qdrant`
-
-<a href="https://github.com/Asmitha7inTech/VCell-AI">↗ EXPLORE PROJECT</a>
+<a href="https://github.com/Asmitha7inTech/VCell-AI">View project ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>📈 QUANTX</h3>
+### 📈 QUANTX
 
 **Quantitative Financial Intelligence**
 
-A platform for exploring trading strategies, backtesting and understanding financial market behaviour.
+Building a platform to experiment with trading strategies, backtesting, and understanding market behaviour.
 
-- SMA / EMA strategies
-- Historical backtesting
-- Transaction costs and slippage
-- Strategy Autopsy and Crash Lab
+`Python` `React` `FastAPI` `Pandas`
 
-`Python` `FastAPI` `React` `Pandas` `NumPy`
-
-<a href="https://github.com/Asmitha7inTech/QuantX">↗ EXPLORE PROJECT</a>
+<a href="https://github.com/Asmitha7inTech/QuantX">View project ↗</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 Vynk</h3>
+### 🌐 Vynk
 
 **Student Social & Collaboration Platform**
 
-A student-focused ecosystem for communication, collaboration and campus engagement.
+Working on a space where students can connect, collaborate, communicate, and build communities.
 
-- Real-time messaging
-- Teams and communities
-- Quests and leaderboards
-- Mentorship and AI matching
+`React` `TypeScript` `Fastify` `PostgreSQL`
 
-`React` `TypeScript` `Fastify` `PostgreSQL` `Prisma`
-
-<a href="https://github.com/Asmitha7inTech/Vynk">↗ EXPLORE PROJECT</a>
+<a href="https://github.com/Asmitha7inTech/Vynk">View project ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>📊 MPLADS Insight</h3>
+### 📊 MPLADS Insight
 
-**Fund Monitoring & Anomaly Detection**
+**Public Fund Analytics**
 
-A data analytics project inspired by SIH problem statement SIH26102.
+Exploring how data analytics can help monitor public fund utilization and identify unusual expenditure patterns.
 
-- Fund utilization analytics
-- Expenditure monitoring
-- Unusual spending pattern exploration
-- Interactive Power BI dashboards
+`Power BI` `SQL` `Data Analytics`
 
-`Power BI` `DAX` `SQL` `Data Mining`
+*Currently in development.*
 
 </td>
 </tr>
 </table>
 
----
+## A few milestones
 
-## `04 / ACHIEVEMENTS & EXPERIENCE`
+- 🏆 **Smart India Hackathon 2026** — Internal Hackathon Winner.
+- 🥇 **Quantexera Featherless AI Challenge** — 1st Place, Team Lead.
+- 🚀 **E-Summit, IIT Madras** — Top 10 among 70+ teams.
+- 🔬 **Open-source development** — Working in the NRNB / VCell ecosystem.
+- 💬 **EDC, CIT** — Marketing & Communication Head.
 
-<div align="center">
+## Beyond the code
 
-<img src="https://img.shields.io/badge/SIH_2026-Internal_Hackathon_Winner-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/QUANTEXERA-1st_Place-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/E--SUMMIT_IIT_MADRAS-TOP_10-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GSoC_2026-NRNB-16A34A?style=for-the-badge"/>
+Currently exploring AI engineering, LLM applications, machine learning, system design, and better ways to build reliable software.
 
-</div>
+Outside of projects, you'll probably find me solving coding problems, participating in hackathons, exploring something new, or working with people who enjoy building things as much as I do.
 
-| Achievement | Recognition |
-|:---|:---|
-| Smart India Hackathon 2026 | Internal Hackathon Winner |
-| Quantexera Featherless AI Challenge | 1st Place · Team Lead |
-| E-Summit · IIT Madras | Top 10 among 70+ teams |
-| Google Summer of Code 2026 | NRNB open-source work |
-| Entrepreneurship Development Cell, CIT | Marketing & Communication Head |
-
----
-
-## `05 / CURRENTLY EXPLORING`
-
-```yaml
-focus:
-  - AI Engineering
-  - Large Language Models
-  - Retrieval Augmented Generation
-  - Machine Learning
-  - Data Analytics
-
-engineering:
-  - System Design
-  - Backend Architecture
-  - API Development
-  - Full-Stack Applications
-  - Open Source
-
-goal: >
-  Build technically sound, useful and scalable
-  applications that solve real-world problems.
-```
-
----
-
-## `06 / GITHUB ANALYTICS`
+## GitHub activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Asmitha7inTech&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=60A5FA&icon_color=818CF8&text_color=C9D1D9&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Asmitha7inTech&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asmitha7inTech&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asmitha7inTech&layout=compact&hide_border=true&theme=transparent" />
 
-<br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Asmitha7inTech&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=60A5FA&currStreakLabel=60A5FA"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Asmitha7inTech&bg_color=0D1117&color=60A5FA&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="98%"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Asmitha7inTech&hide_border=true&theme=transparent" />
 
 </div>
 
 ---
 
-## `07 / CONNECT`
-
 <div align="center">
 
-<a href="https://github.com/Asmitha7inTech">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/asmitha-t-744000245/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+### Always learning. Always building.
 
-<br/><br/>
+*Thanks for stopping by!*
 
-**Interested in AI, Data Science, open source or building something interesting? Let's connect.**
+<a href="https://github.com/Asmitha7inTech">GitHub</a> ·
+<a href="https://www.linkedin.com/in/asmitha-t-744000245/">Let's connect</a>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:090E1A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,50:1e3a5f,100:101827&height=100&section=footer" width="100%" />
 
 </div>
-
-<!-- END OF README -->
